@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#0a1a0b"/>
+  <circle cx="200" cy="180" r="70" fill="#495057" opacity="0.8"/>
+  <circle cx="200" cy="180" r="45" fill="#1a3a1b"/>
+  <circle cx="200" cy="180" r="20" fill="#495057" opacity="0.5"/>
+  <text x="200" y="310" font-family="Arial" font-size="24" fill="#ADB5BD" text-anchor="middle" font-weight="bold">BEARING</text>
+</svg>
